@@ -1,0 +1,8 @@
+{
+  "name": "devleader-skills",
+  "author": { "name": "Dev Leader" },
+  "version": "0.1.0",
+  "license": "MIT",
+  "description": "Dev Leader workflows for coding agents.",
+  "skills": []
+}

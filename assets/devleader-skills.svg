@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 164" width="960" height="164" role="img" aria-labelledby="title">
+  <title id="title">Dev Leader Skills</title>
+  <rect x="1" y="1" width="958" height="162" rx="18" fill="#101a2b" stroke="#253853" stroke-width="2"/>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="9">
+    <path d="M84 56 56 82l28 26M150 56l28 26-28 26" stroke="#479bff"/>
+    <path d="m130 42-26 80" stroke="#f1f5ff"/>
+  </g>
+  <text x="216" y="111" fill="#f1f5ff" font-family="Calibri, Arial, sans-serif" font-weight="700" font-size="82">Dev Leader <tspan fill="#479bff">Skills</tspan></text>
+</svg>

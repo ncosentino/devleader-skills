@@ -1,0 +1,12 @@
+{
+  "name": "devleader",
+  "description": "Dev Leader's collection of coding agent plugins.",
+  "owner": { "name": "Dev Leader" },
+  "plugins": [
+    {
+      "name": "devleader-skills",
+      "source": "./",
+      "description": "Dev Leader workflows for coding agents."
+    }
+  ]
+}
